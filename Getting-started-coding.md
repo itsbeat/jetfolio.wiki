@@ -13,7 +13,7 @@
 1. Entrare nella cartella 'code' e poi 'server'.
 1. Avviare mysql server (tramite xampp/lampp).
 1. Assicurarsi di avere una versione aggiornata di php 
->`php --version`
+    `php --version`
 >e composer
 >`php PATH\composer.phar --version`.
 1. Assicurarsi di avere tutte le istanze di composer aggiornate, comando: `composer install`.
