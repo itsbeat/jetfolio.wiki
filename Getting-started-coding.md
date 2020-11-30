@@ -22,8 +22,8 @@ NB. assicurarsi di aver precedentemente creato in locale un db nominato 'jetfoli
 1. Avviare larvel server: `php artisan serve`
 
 ### preparare il frontend
-2. Entrare nella cartella 'code' e poi 'client'.
-2. Assicurarsi di avere tutte le istanze ed i pacchetti npm aggiornati: \
+9. Entrare nella cartella 'code' e poi 'client'.
+9. Assicurarsi di avere tutte le istanze ed i pacchetti npm aggiornati: \
 `npm install`
-2. Avviare il server locale: \
+9. Avviare il server locale: \
 `npm run serve`
