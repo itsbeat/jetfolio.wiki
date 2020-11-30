@@ -12,7 +12,7 @@
 ### preparare il backend
 1. Entrare nella cartella 'code' e poi 'server'.
 1. Avviare mysql server (tramite xampp/lampp).
-1. Assicurarsi di avere una versione aggiornata di php 
+1. Assicurarsi di avere una versione aggiornata di php\
     `php --version`
 >e composer
 >`php PATH\composer.phar --version`.
