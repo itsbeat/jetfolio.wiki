@@ -1,3 +1,7 @@
+# Descrizione 
+
+Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nella cartella dedicata alla grafica
+
 # 28/10/2020
 
 ### Grafica
@@ -50,7 +54,7 @@ Arrivando così ad avere già una parte di codice funzionante che richiede solo 
 
 ### Grafica
 
-Il team di grafica ha individuato la principale palette di colori dalla quale hanno elaborato il seguente logo
+Il team di grafica ha individuato la principale palette di colori dalla quale hanno elaborato il logo.
 
 È stato inoltre scelto il font da utilizzare ossia Verdana.
 In parallelo a tutto ciò il resto del team sta proseguendo con lo sviluppo del mockup completo
