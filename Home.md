@@ -1,4 +1,4 @@
-# Welcome to the jetfolio wiki!
+### Welcome to the jetfolio wiki!
 
 ## Indice
 
