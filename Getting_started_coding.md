@@ -1,3 +1,5 @@
+[Torna alla Home](./Home)
+
 ## Prerequisiti:
 * php 7+.
 * composer.
