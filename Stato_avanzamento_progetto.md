@@ -4,10 +4,6 @@
 
 Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nella cartella dedicata alla grafica
 
-Indice
-* [28/10/2020](28/10/2020)
-* [11/11/2020](11/10/2020)
-
 # 28/10/2020
 
 ### Grafica
@@ -69,7 +65,26 @@ In parallelo a tutto ciò il resto del team sta proseguendo con lo sviluppo del 
 
 In attesa del completamento del mockup entrambi i team hanno concordato di sviluppare la Web App utilizzando i due framework Laravel e Vue js perciò il tempo fino ad adesso è stato dedicato all’approfondimento di quest’ultimi.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+**A causa di alcuni problemi l'avanzamento del progetto ha subito bruschi ritardi e per forza di cose la data di completamento è slittata alla fine di gennaio**
+
+# 17/12/2020
+
+### Grafica
+
+Il team di grafica ha praticamente finito tutte le task, ossia:
+* Creazione Logo
+* Creazione mockup (versione desktop e mobile)
+* Scelta di font e colori
+* Creazione di testi e ricerca di immagini campione
+* Preparazione presentazione
+
+Alcune di queste si trova in fase di verifica che richiede un confronto in presenza.
+
+### Front-End / Back-End
+
+Entrambi i team si sono divisi le parti della Web App tra i vari membri e stanno procedendo con la stesura del codice che verrà poi assemblato sulla piattaforma Github. 
 
 
 
