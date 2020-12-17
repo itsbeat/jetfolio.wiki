@@ -67,6 +67,8 @@ In attesa del completamento del mockup entrambi i team hanno concordato di svilu
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 **A causa di alcuni problemi l'avanzamento del progetto ha subito bruschi ritardi e per forza di cose la data di completamento è slittata alla fine di gennaio**
 
 # 17/12/2020
