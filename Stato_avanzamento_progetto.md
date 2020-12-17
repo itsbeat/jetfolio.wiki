@@ -4,6 +4,10 @@
 
 Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nella cartella dedicata alla grafica
 
+Indice
+* [28/10/2020](28/10/2020)
+* [11/11/2020](11/10/2020)
+
 # 28/10/2020
 
 ### Grafica
