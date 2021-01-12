@@ -75,18 +75,28 @@ In attesa del completamento del mockup entrambi i team hanno concordato di svilu
 
 ### Grafica
 
-Il team di grafica ha praticamente finito tutte le task, ossia:
+Il team di grafica ha completato le seguenti task:
 * Creazione Logo
 * Creazione mockup (versione desktop e mobile)
 * Scelta di font e colori
+
+In questo momento si trovano in una fase di verifica, per farlo è richiesto una discussione in presenza
+
+Inoltre ha avviato delle nuove task ossia:
 * Creazione di testi e ricerca di immagini campione
 * Preparazione presentazione
+* Organizzazione evento
 
-Alcune di queste si trova in fase di verifica che richiede un confronto in presenza.
 
 ### Front-End / Back-End
 
 Entrambi i team si sono divisi le parti della Web App tra i vari membri e stanno procedendo con la stesura del codice che verrà poi assemblato sulla piattaforma Github. 
+
+# 12/01/2021
+
+### Grafica
+
+Il team ha definitivamente completato il discorso relativo al logo e al mockup ora si sta concentrando sulla creazione della presentazione 
 
 
 
