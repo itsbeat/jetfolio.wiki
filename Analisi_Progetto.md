@@ -11,7 +11,7 @@ Lo scopo del progetto è quello di creare una Webapp social esclusiva per gli e-
 
 ## Funzioni
 L’app permetterà di condividere e promuovere i progetti che siano finiti o in corso tra i vari utenti registrati sulla piattaforma.
-Disporrà di una Homepage che mostrerà gli e-portfolio/progetti sulla base degli interessi dell’utente.
+Disporrà di una Homepage che mostrerà i progetti sulla base degli interessi dell’utente.
 Sarà presente un’area personale dove ogni utente potrà modificare le sue informazioni ed inserire i suoi progetti, l'app è pensata per rendere il profilo di una persona il suo e-portfolio
 L’utente sarà in grado di interagire con i progetti degli altri, inoltre avrà anche la possibilità di promuovere i propri progetti ed il proprio e-portfolio attraverso gli altri canali social.
 
@@ -47,7 +47,7 @@ Si fa fede che ogni persona agisca per il bene del progetto, che il tempo che de
 | Back End   	| Michele, Mattia, Alberto S, Federico, Giovanni, Marvin                                        	|
 
 ## Tempistiche
-È stato fatto un diagramma approssimativo che prevede lo sviluppo di tutte le macro aree descritte sopra in maniera continua fino a dicembre ossia la data in cui si presuppone già di riuscire ad avere un’applicazione funzionante. Visti i problemi che sono emersi durante la fase di sviluppo il completamento della Web App slitta ad una data non ancora stabilita, in base all'andamento delle lezioni quest'ultima verrà stabilita in maniera più precisa.
+È stato fatto un diagramma approssimativo che prevede lo sviluppo di tutte le macro aree descritte sopra in maniera continua fino a dicembre ossia la data in cui si presuppone già di riuscire ad avere un’applicazione funzionante. Visti i problemi che sono emersi durante la fase di sviluppo il completamento della Web App slitta alla fine di gennaio 2021 e verrà presentata il 5 febbraio
 
 
 
