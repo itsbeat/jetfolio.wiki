@@ -11,7 +11,8 @@
 
 Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nelle cartelle dedicate.
 
-# 28/10/2020 [Torna all'indice](#Indice)
+# 28/10/2020
+[Torna all'indice](#Indice) 
 
 ### Grafica
 Il team ha creato una lista di task da fare:
@@ -66,6 +67,7 @@ In attesa della realizzazione del mockup completo i membri del team hanno svilup
 Arrivando così ad avere già una parte di codice funzionante che richiede solo degli adattamenti
 
 # 11/11/2020
+[Torna all'indice](#Indice) 
 
 ### Grafica
 
@@ -85,6 +87,7 @@ In attesa del completamento del mockup entrambi i team hanno concordato di svilu
 **A causa di alcuni problemi l'avanzamento del progetto ha subito bruschi ritardi e per forza di cose la data di completamento è slittata alla fine di gennaio**
 
 # 17/12/2020
+[Torna all'indice](#Indice) 
 
 ### Grafica
 
@@ -106,6 +109,7 @@ Inoltre ha avviato delle nuove task ossia:
 Entrambi i team si sono divisi le parti della Web App tra i vari membri e stanno procedendo con la stesura del codice che verrà poi assemblato sulla piattaforma Github. 
 
 # 12/01/2021
+[Torna all'indice](#Indice) 
 
 ### Grafica
 
@@ -127,8 +131,8 @@ Il team sta avanzando nello sviluppo del codice e API relativo a:
 * Profilo utente
 * Creazione progetto
 
-
 # 22/01/2021
+[Torna all'indice](#Indice) 
 
 ### Grafica
 
