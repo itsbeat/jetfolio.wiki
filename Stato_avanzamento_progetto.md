@@ -1,8 +1,11 @@
 [Torna alla Home](./Home)
 
+# Indice
+- [1° aggiornamento](28/10/2020)
+
 # Descrizione 
 
-Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nella cartella dedicata alla grafica
+Periodicamente verranno inseriti in questa sezione tutti gli avanzamenti condotti dai vari team, tutto il materiale che viene citato in questa pagina si può trovare nella repository nella cartelle dedicate.
 
 # 28/10/2020
 
