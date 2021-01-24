@@ -1,7 +1,7 @@
 [Torna alla Home](./Home)
 
 # Indice
-- [1° aggiornamento](28/10/2020)
+- [1° aggiornamento](#28/10/2020)
 
 # Descrizione 
 
